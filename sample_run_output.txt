@@ -1,0 +1,10 @@
+Analysis completed.
+\nMODEL COMPARISON (SYNTHETIC DEMONSTRATION DATA)
+  level_group        model         MAE        RMSE
+ postgraduate  LinearTrend  600.063636  662.200035
+ postgraduate        Naive  670.625000  731.220365
+ postgraduate RandomForest  644.645792  737.056971
+undergraduate  LinearTrend 1160.644697 1272.828658
+undergraduate        Naive 1018.875000 1149.210629
+undergraduate RandomForest 1067.921250 1188.724029
+\nOutputs: reports/ and figures/
